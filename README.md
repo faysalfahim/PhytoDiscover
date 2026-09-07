@@ -1,8 +1,6 @@
-# PhytoDiscover
+# FlexAutoDock
 
-A phytochemical-based drug discovery platform. Users search a plant compound
-database, select protein targets, configure molecular docking, and view
-binding affinity results.
+FlexAutoDock eases the hassle of non-tech researchers to explore the molecular docking analysis with just a few clicks. Ligand & protein preparation is not a nightmare anymore; you just need to upload the list of drugs/compounds, and it will process everything in a jiffy.
 
 ## Stack
 
